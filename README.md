@@ -1,5 +1,14 @@
 # Los Pollos Hermanos Tech
 
+
+CRIAR PASTA HTACCESS
+
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]
+
+
 Trabalho de lab de programação.
 
 Site institucional de uma empresa fictícia de segurança digital inspirada no universo Los Pollos Hermanos, com vitrine pública de produtos integrada ao MySQL e painel administrativo com login.
